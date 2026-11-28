@@ -70,11 +70,9 @@ sorted, indexed BAM
 
 ## Data availability
 
-Raw sequencing data are deposited in the European Genome-phenome Archive (EGA) under accession `[EGAS__________]` and are available under controlled access through the Data Access Committee `[EGAC__________]`. No sequencing data or variant files are included in this repository.
+Raw sequencing data are deposited in the European Genome-phenome Archive (EGA) under accession "" and are available under controlled access through the Data Access Committee. No sequencing data or variant files are included in this repository.
 
 ## Citation
 
 If you use this code, please cite the Zenodo archive and the paper:
 
-> `[Authors]. [Title]. [Journal] [Year]. DOI: [paper DOI]`
-> `[Authors]. [Repository name] (v1.0.0). Zenodo. DOI: [10.5281/zenodo.XXXXXXX]`
