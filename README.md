@@ -47,26 +47,6 @@ This repository contains the command-line steps and Python/R scripts used for BA
 
 ---
 
-## Workflow
-
-```
-sorted, indexed BAM
- ├─ BAM QC (samtools, NanoStat, LongReadSum)
- ├─ Mutect2 -> FilterMutectCalls -> PASS -> VEP -> columns -> DP >= 15
- ├─ ClairS-TO -> PASS (SNV, indel) -> merge -> VEP -> columns -> DP >= 15 (xlsx)
- └─ HaplotypeCaller -> VEP -> columns -> DP >= 15
-        │
-        ▼
- ClairS-TO calls minus HaplotypeCaller overlap  (04)
-        │
-        ▼
- genes in case_set.txt only  (05)
-        │
-        ├─ strand support (06) ─┐
-        ├─ phasing (07) ────────┴─> merged sheet (08)
-        └─ Ts/Tv + substitution table (09) -> bubble plots (11)
- HaplotypeCaller SNPs -> ALT-depth Ts/Tv (10) -> bubble plot (11)
-```
 
 ## Data availability
 
