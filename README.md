@@ -1,6 +1,6 @@
 # Somatic and germline variant analysis of long-read sequencing data
 
-Analysis scripts accompanying **[PAPER TITLE]** ([JOURNAL], [YEAR]).
+Analysis scripts accompanying [PAPER DETAILS]
 
 This repository contains the command-line steps and Python/R scripts used for BAM quality control, somatic and germline variant calling, annotation, filtering, phasing, strand-support analysis and Ts/Tv summaries. No sequencing data are stored here (see [Data availability]).
 
