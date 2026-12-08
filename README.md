@@ -1,6 +1,6 @@
 # Somatic and germline variant analysis of long-read sequencing data
 
-Analysis scripts accompanying **[PAPER TITLE]** ([JOURNAL], [YEAR]).
+Analysis scripts accompanying [PAPER DETAILS]
 
 This repository contains the command-line steps and Python/R scripts used for BAM quality control, somatic and germline variant calling, annotation, filtering, phasing, strand-support analysis and Ts/Tv summaries. No sequencing data are stored here (see [Data availability]).
 
@@ -47,34 +47,12 @@ This repository contains the command-line steps and Python/R scripts used for BA
 
 ---
 
-## Workflow
-
-```
-sorted, indexed BAM
- ├─ BAM QC (samtools, NanoStat, LongReadSum)
- ├─ Mutect2 -> FilterMutectCalls -> PASS -> VEP -> columns -> DP >= 15
- ├─ ClairS-TO -> PASS (SNV, indel) -> merge -> VEP -> columns -> DP >= 15 (xlsx)
- └─ HaplotypeCaller -> VEP -> columns -> DP >= 15
-        │
-        ▼
- ClairS-TO calls minus HaplotypeCaller overlap  (04)
-        │
-        ▼
- genes in case_set.txt only  (05)
-        │
-        ├─ strand support (06) ─┐
-        ├─ phasing (07) ────────┴─> merged sheet (08)
-        └─ Ts/Tv + substitution table (09) -> bubble plots (11)
- HaplotypeCaller SNPs -> ALT-depth Ts/Tv (10) -> bubble plot (11)
-```
 
 ## Data availability
 
-Raw sequencing data are deposited in the European Genome-phenome Archive (EGA) under accession `[EGAS__________]` and are available under controlled access through the Data Access Committee `[EGAC__________]`. No sequencing data or variant files are included in this repository.
+Raw sequencing data are deposited in the European Genome-phenome Archive (EGA) under accession "" and are available under controlled access through the Data Access Committee. No sequencing data or variant files are included in this repository.
 
 ## Citation
 
 If you use this code, please cite the Zenodo archive and the paper:
 
-> `[Authors]. [Title]. [Journal] [Year]. DOI: [paper DOI]`
-> `[Authors]. [Repository name] (v1.0.0). Zenodo. DOI: [10.5281/zenodo.XXXXXXX]`
