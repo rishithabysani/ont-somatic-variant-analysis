@@ -50,7 +50,7 @@ This repository contains the command-line steps and Python/R scripts used for BA
 
 ## Data availability
 
-Raw sequencing data are deposited in the European Genome-phenome Archive (EGA) under accession "" and are available under controlled access through the Data Access Committee. No sequencing data or variant files are included in this repository.
+Raw sequencing data are deposited in the European Genome-phenome Archive (EGA) under accession "EGA50000002177" and are available under controlled access through the Data Access Committee. No sequencing data or variant files are included in this repository.
 
 ## Citation
 
