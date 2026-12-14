@@ -11,7 +11,7 @@ python ./run_clairs_to \
   --tumor_bam_fn /path/sample.sorted.bam \
   --ref_fn /path/hg38.fa \
   --threads 4 \
-  --platform ont_r10_dorado_hac_5khz_v6 \
+  --platform ont_r10_dorado_sup_5khz_ssrs\
   --output_dir /path/clairs_output_control/ \
 
 #PASS filter (SNV + indel separately)
